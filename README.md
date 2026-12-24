@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🔴 QYFAILL
+### Red Agency — Web • AI • Automation
 
-<!--
-**Qyfaill/Qyfaill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **We build brands that dominate.** ⚫🔴
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ What We Do
+- 🌐 **Web Development** — fast, modern, conversion-focused websites
+- 🤖 **AI Solutions** — chatbots, automation & smart workflows
+- 🎨 **Branding** — logos & identities that stand out
+- 📈 **Digital Growth** — content & systems that scale
+
+## 🧰 Our Stack
+`JavaScript` `Python` `Node.js` `React` `APIs` `AI Models` `Automation`
+
+## 🤝 Work With Us
+📩 crownwar8@gmail.com
+
+---
+⚫ **QYFAILL — RED AGENCY** 🔴 *Bold ideas. Black & red results.*
