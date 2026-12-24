@@ -1,19 +1,18 @@
 # 🔴 QYFAILL
-### Red Agency — Web • AI • LLM Models
+### Red Agency — LLM Models • AI Training • Model Building
 
 > **We build brands that dominate.** ⚫🔴
 
 ---
 
 ## ⚡ What We Do
+- 🧠 **LLM Fine-Tuning** — custom models trained on your data
+- 🏗️ **Model Training** — AI models built & trained from scratch
+- 🤖 **AI Agents & RAG** — smart agents powered by LLM models
 - 🌐 **Web Development** — fast, modern, conversion-focused websites
-- 🧠 **LLM Models** — GPT, Claude & Gemini powered products
-- 🤖 **AI Agents** — smart agents, chatbots & RAG systems
-- 🎨 **Branding** — logos & identities that stand out
-- 📈 **Digital Growth** — content & systems that scale
 
 ## 🧰 Our Stack
-`JavaScript` `Python` `Node.js` `React` `LLM Models` `Prompt Engineering` `AI Agents` `RAG` `LangChain` `APIs`
+`LLM Fine-Tuning` `Model Training` `PyTorch` `TensorFlow` `Hugging Face` `Transformers` `LoRA / QLoRA` `RLHF` `Dataset Preparation` `Model Deployment` `MLOps` `CUDA / GPU Training` `Diffusion Models` `Computer Vision` `NLP` `Python` `JavaScript`
 
 ## 🤝 Work With Us
 📩 crownwar8@gmail.com
